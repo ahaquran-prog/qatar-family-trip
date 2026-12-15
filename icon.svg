@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffc98a"/>
+      <stop offset="1" stop-color="#ffecd6"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" fill="url(#sky)"/>
+  <circle cx="402" cy="118" r="58" fill="#fff4dc"/>
+  <path d="M0 370 Q120 318 250 356 T512 340 V512 H0z" fill="#efc07c"/>
+  <rect y="404" width="512" height="108" fill="#3b2c30"/>
+  <path d="M20 460h60M130 460h60M240 460h60M350 460h60M460 460h60" stroke="#f5c451" stroke-width="10" stroke-linecap="round"/>
+
+  <g transform="translate(30 24) scale(0.88)">
+  <!-- car body -->
+  <path d="M60 378v-34c0-24 14-38 38-42l70-12 46-44c10-10 22-14 36-14h136c18 0 32 8 42 22l34 46 22 4c22 4 34 20 34 40v34c0 10-8 18-18 18H78c-10 0-18-8-18-18z" fill="#8A1538"/>
+  <path d="M190 292l36-36c6-6 12-8 20-8h52v44z" fill="#d7ecf7"/>
+  <path d="M312 248h62c10 0 18 4 24 12l24 32H312z" fill="#d7ecf7"/>
+  <path d="M302 248v104" stroke="#5e0e26" stroke-width="6"/>
+  <path d="M60 340h416" stroke="#ffffff" stroke-width="8" opacity=".85"/>
+  <rect x="246" y="306" width="26" height="8" rx="4" fill="#fff" opacity=".8"/>
+  <rect x="344" y="306" width="26" height="8" rx="4" fill="#fff" opacity=".8"/>
+  <path d="M62 318h22a8 8 0 0 1 0 16H62z" fill="#ffd66b"/>
+  <path d="M476 322h-14a6 6 0 0 0 0 12h14z" fill="#ff6b5a"/>
+
+  <!-- wheels -->
+  <g>
+    <circle cx="150" cy="396" r="44" fill="#1b1214"/>
+    <circle cx="150" cy="396" r="20" fill="#d9d4d0"/>
+    <circle cx="386" cy="396" r="44" fill="#1b1214"/>
+    <circle cx="386" cy="396" r="20" fill="#d9d4d0"/>
+  </g>
+  <g transform="translate(0 -14)">
+  <!-- luggage on the roof -->
+  <g stroke="#5e0e26" stroke-width="6" stroke-linejoin="round">
+    <rect x="186" y="156" width="82" height="80" rx="12" fill="#f2994a"/>
+    <rect x="274" y="178" width="70" height="58" rx="10" fill="#2bb3a3"/>
+    <rect x="350" y="142" width="50" height="94" rx="10" fill="#f5c451"/>
+  </g>
+  <path d="M212 156v-14a10 10 0 0 1 10-10h10a10 10 0 0 1 10 10v14" fill="none" stroke="#5e0e26" stroke-width="6"/>
+  <path d="M366 142v-12h18v12" fill="none" stroke="#5e0e26" stroke-width="6"/>
+  <path d="M227 158v76M309 180v54M375 144v90" stroke="#5e0e26" stroke-width="5" opacity=".35"/>
+  <path d="M178 212h232" stroke="#1b1214" stroke-width="7" stroke-linecap="round" opacity=".55"/>
+  <!-- roof rack -->
+  <path d="M180 246h228" stroke="#1b1214" stroke-width="10" stroke-linecap="round"/>
+  <path d="M200 246v12M388 246v12" stroke="#1b1214" stroke-width="9" stroke-linecap="round"/>
+
+  </g>
+  </g>
+</svg>
